@@ -1,0 +1,157 @@
+\DeclareMathAlphabet\mathbfcal{OMS}{cmsy}{b}{n}
+
+% Layout macros
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}[theorem]
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{assumption}{Assumption}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{condition}{Condition}
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem{quest}{Question}[section]
+\newtheorem{question}[quest]{Question}
+
+\def\blfootnote{\gdef\@thefnmark{}\@footnotetext}
+
+\newcommand{\cmark}{\ding{51}} % Tick
+\newcommand{\xmark}{\ding{55}} % Cross
+
+\DeclareMathOperator{\arcsinh}{arcsinh}
+\DeclareMathOperator{\grad}{grad}
+
+% diffusion models
+\newcommand{\density}{p}
+
+% pullback
+\newcommand{\diffeo}{\varphi}
+\newcommand{\diffeoB}{\phi}
+\newcommand{\diffeoC}{\psi}
+\newcommand{\diffeoD}{\omega}
+
+%% Sets
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Natural}{\mathbb{N}}
+\newcommand{\Real}{\mathbb{R}}
+\newcommand{\Sphere}{\mathbb{S}}
+\newcommand{\Hyperboloid}{\mathbb{H}}
+\newcommand{\Disk}{\mathbb{D}}
+
+\newcommand{\ball}{\mathbb{B}}
+
+\newcommand{\manifold}{\mathcal{M}}
+\newcommand{\manifoldB}{\mathcal{N}}
+\newcommand{\tangent}{\mathcal{T}}
+\newcommand{\vectorfield}{\mathscr{X}}
+
+
+% Riemannian geometry
+\newcommand{\metric}{g}
+\newcommand{\distance}{d}
+\newcommand{\geodesic}{\gamma}
+\newcommand{\partransport}{\mathcal{P}}
+\newcommand{\reflection}{\operatorname{refl}}
+\newcommand{\curvature}{R}
+\newcommand{\sectionalcurvature}{K}
+\newcommand{\metricTensor}{g}
+\newcommand{\tangentVector}{\Xi}
+\newcommand{\tangentVectorComp}{\xi}
+\newcommand{\tangentVectorB}{\Phi}
+\newcommand{\tangentVectorC}{\Psi}
+\newcommand{\onbtangentVector}{\Theta}
+\newcommand{\cotangentVector}{\omega}
+\newcommand{\Grad}{\operatorname{grad}}
+\newcommand{\Hess}{\operatorname{Hess}}
+
+\newcommand{\mPoint}{\mathbf{p}}
+\newcommand{\mPointB}{\mathbf{q}}
+\newcommand{\mPointC}{\mathbf{r}}
+\newcommand{\mPointM}{\mathbf{m}}
+
+\newcommand{\function}{f}
+
+% iso-mappings
+\newcommand{\iso}{\operatorname{iso}}
+\newcommand{\timechange}{\tau}
+\newcommand{\vectorchange}{\tau}
+\newcommand{\isoDiffeo}{\rho}
+
+
+% 
+\newcommand{\dimInd}{d} % dimension index
+\newcommand{\dimIndB}{r} % dimension index
+\newcommand{\Vector}{\mathbf{x}} % point/vector in Euclidean space
+\newcommand{\VectorB}{\mathbf{y}} % point/vector in Euclidean space
+\newcommand{\VectorC}{\mathbf{z}} % point/vector in Euclidean space
+\newcommand{\VectorD}{\mathbf{u}} % point/vector in Euclidean space
+\newcommand{\VectorE}{\mathbf{v}} % point/vector in Euclidean space
+\newcommand{\VectorF}{\mathbf{w}} % point/vector in Euclidean space
+\newcommand{\stoVector}{\mathbf{X}} % point/vector in Euclidean space
+\newcommand{\stoVectorB}{\mathbf{Y}} % point/vector in Euclidean space
+\newcommand{\VectorQ}{\mathbf{q}}
+\newcommand{\Matrix}{\mathbf{X}} % 
+\newcommand{\MatrixB}{\mathbf{Y}} % 
+\newcommand{\Tensor}{\mathbfcal{X}} %
+\newcommand{\TensorB}{\mathbfcal{Y}}
+\newcommand{\TensorQ}{\mathbfcal{Q}}
+
+% k-means
+\newcommand{\centroid}{\mathbf{c}}
+\newcommand{\clusterLabel}{\mathbf{l}}
+
+% inverse problems
+\newcommand{\forward}{\mathbf{A}}
+\newcommand{\source}{\mathbf{b}}
+
+% data
+\newcommand{\dataPointNum}{n} % 
+\newcommand{\DataTensor}{\mathbfcal{F}} % 
+
+% DL
+\newcommand{\networkParams}{\theta} %
+\newcommand{\networkParamsB}{\eta} %
+\newcommand{\networkParamsSet}{\Theta} %
+\newcommand{\networkWeightVector}{\mathbf{w}} %
+\newcommand{\CCnetworkWeightVector}{\mathbf{v}}
+\newcommand{\latentVector}{\mathbf{p}} % point/vector in Euclidean space
+\newcommand{\latentVectorB}{\mathbf{q}} % point/vector in Euclidean space
+\newcommand{\latentVectorC}{\mathbf{r}} % point/vector in Euclidean space
+\newcommand{\encoder}{E}
+\newcommand{\autoencoder}{T}
+
+\newcommand{\optim}[1]{\bar{#1}}
+
+% indexing
+\newcommand{\sumIndA}{i} % sum index
+\newcommand{\sumIndB}{j} % sum index
+\newcommand{\sumIndC}{k} % sum index
+\newcommand{\sumIndD}{l} % sum index
+\newcommand{\coordIndA}{u} % sum index
+\newcommand{\coordIndB}{v} % sum index
+\newcommand{\coordIndC}{w} % sum index
+% \newcommand{\coordIndD}{s} % sum index
+\newcommand{\iterInd}{\ell} % sum index
+
+% \newcommand{\argmin}{\operatorname*{argmin}}
+% \newcommand{\argmax}{\operatorname*{argmax}}
+\newcommand{\diag}{\operatorname*{diag}}
+\newcommand{\trace}{\operatorname*{tr}}
+
+% other environments
+\newenvironment{issuebox}[1]{
+	\begin{center}
+		\begin{tabular}{|p{0.9\textwidth}|}
+			\hline\\
+			\textbf{#1}
+		}
+		{
+		\\\\\hline
+		\end{tabular}
+		\end{center}
+}
